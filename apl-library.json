@@ -1,0 +1,20 @@
+{
+  "name": "networkx",
+  "package": "networkx",
+  "version": "1.0.0",
+  "title": "مكتبة networkx — الرسوم البيانية والشبكات للغة APL",
+  "description": "الرسوم البيانية والشبكات. كلمات عربية للغة APL تلف حزمة networkx.",
+  "entry": "networkx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "networkx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "networkx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-networkx"
+}
